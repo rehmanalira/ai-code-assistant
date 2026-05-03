@@ -34,3 +34,9 @@ It allows users to paste code and get AI-powered explanations, refactoring sugge
 ---
 
 ## ⚙️ How It Works
+
+
+<img width="813" height="705" alt="image" src="https://github.com/user-attachments/assets/26a00d70-b169-437f-92e7-f9e76cfaf06c" />
+
+
+
