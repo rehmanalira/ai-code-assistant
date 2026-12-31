@@ -1,42 +1,54 @@
-# AI Code Assistant 🚀
+# AI Code Assistant
 
-A full-stack AI-powered code analysis tool built with **Vue.js + Laravel + OpenRouter AI**.
+A full-stack AI-powered code analysis tool built with **Laravel + Vue 3 + OpenRouter AI**.
+Users paste code and receive AI-generated analysis, explanations and improvement suggestions
+through a clean Vue.js interface backed by a Laravel REST API.
 
-It allows users to paste code and get AI-powered explanations, refactoring suggestions, and improvements.
+## Features
 
----
+- Paste code in multiple languages and get instant AI analysis
+- Explanation, bug spotting and improvement suggestions powered by LLM APIs
+- Laravel REST API with validation, error handling and rate-limit awareness
+- Vue 3 frontend with reactive, component-based UI
 
-## 📌 Features
+## Tech stack
 
-- AI Code Explanation
-- Code Refactoring Suggestions
-- Code Optimization Tips
-- Clean Dark UI
-- Full-stack API integration
-- Simple and fast workflow
+- **Backend:** PHP 8, Laravel, REST API design
+- **Frontend:** Vue 3, JavaScript
+- **AI:** OpenRouter API (LLM integration)
+- **Database:** MySQL
+- **DevOps:** Docker, GitHub Actions CI
 
----
+## Architecture
 
-## 🧠 Tech Stack
+```
+Vue 3 frontend  ->  Laravel REST API  ->  OpenRouter AI API
+                          |
+                        MySQL
+```
 
-### Frontend
-- Vue 3
-- Axios
-- Vite
+## Setup
 
-### Backend
-- Laravel (REST API)
-- PHP
+```bash
+git clone https://github.com/rehmanalira/ai-code-assistant.git
+cd ai-code-assistant
+composer install
+cp .env.example .env
+php artisan key:generate
+php artisan migrate
+npm install && npm run build
+php artisan serve
+```
 
-### AI
-- OpenRouter API (LLM models)
+Add your `OPENROUTER_API_KEY` to `.env`.
 
----
+### With Docker
 
-## ⚙️ How It Works
+```bash
+docker compose up -d
+```
 
+## Author
 
-<img width="813" height="705" alt="image" src="https://github.com/user-attachments/assets/26a00d70-b169-437f-92e7-f9e76cfaf06c" />
-
-
-
+Muhammad Abdur Rehman — Full Stack Developer (PHP/Laravel/Vue.js/React.js/TypeScript)
+[LinkedIn](https://www.linkedin.com/in/rehmanalira) · [GitHub](https://github.com/rehmanalira)
